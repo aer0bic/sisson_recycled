@@ -1,0 +1,1 @@
+var json_AirTempProbe_6 = {"type":"FeatureCollection","name":"AirTempProbe_6","crs":{"type":"name","properties":{"name":"urn:ogc:def:crs:OGC:1.3:CRS84"}},"features":[{"type":"Feature","properties":{"Addr_":"R56"},"geometry":{"type":"Point","coordinates":[176.790223061666666,-39.649048265]}}]}
